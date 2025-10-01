@@ -1,0 +1,122 @@
+/**
+ * Editor Styles
+ *
+ * Additional styles for block editor.
+ *
+ * @package FootballData
+ */
+
+/* Block wrapper in editor */
+.wp-block-football-data-match-display {
+	margin: 20px 0;
+}
+
+.editor-styles-wrapper .wp-block-football-data-match-display {
+	margin: 20px 0;
+}
+
+/* Remove default padding/border from ServerSideRender wrapper */
+.wp-block-football-data-match-display > div {
+	border: none;
+	padding: 0;
+	background: transparent;
+}
+
+/* Preview loading state */
+.wp-block-football-data-match-display .components-placeholder {
+	min-height: 200px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	border: 1px dashed #ccc;
+	border-radius: 4px;
+	background-color: #fafafa;
+}
+
+.wp-block-football-data-match-display .components-spinner {
+	margin: 10px auto;
+}
+
+/* Ensure frontend styles work in editor */
+.editor-styles-wrapper .football-data-block {
+	/* Inherit all frontend styles */
+}
+
+/* Fix for editor iframe isolation */
+.editor-styles-wrapper .football-table-wrapper {
+	overflow-x: auto;
+}
+
+/* Override WordPress editor styles that break table layout */
+.editor-styles-wrapper .football-table,
+.block-editor-block-list__layout .football-table {
+	display: table !important;
+	width: 100% !important;
+	border-collapse: collapse !important;
+}
+
+.editor-styles-wrapper .football-table thead,
+.block-editor-block-list__layout .football-table thead {
+	display: table-header-group !important;
+}
+
+.editor-styles-wrapper .football-table tbody,
+.block-editor-block-list__layout .football-table tbody {
+	display: table-row-group !important;
+}
+
+.editor-styles-wrapper .football-table tr,
+.block-editor-block-list__layout .football-table tr {
+	display: table-row !important;
+}
+
+.editor-styles-wrapper .football-table th,
+.editor-styles-wrapper .football-table td,
+.block-editor-block-list__layout .football-table th,
+.block-editor-block-list__layout .football-table td {
+	display: table-cell !important;
+	padding: 12px 8px !important;
+	text-align: left !important;
+	vertical-align: middle !important;
+}
+
+/* Fix team crest size in editor */
+.editor-styles-wrapper .team-crest,
+.block-editor-block-list__layout .team-crest {
+	width: 24px !important;
+	height: 24px !important;
+	max-width: 24px !important;
+	max-height: 24px !important;
+	object-fit: contain !important;
+	vertical-align: middle !important;
+	margin-right: 8px !important;
+}
+
+/* Fix status badges in editor */
+.editor-styles-wrapper .status-badge,
+.block-editor-block-list__layout .status-badge {
+	display: inline-block !important;
+	padding: 4px 8px !important;
+	border-radius: 3px !important;
+	font-size: 11px !important;
+	font-weight: 600 !important;
+	text-transform: uppercase !important;
+}
+
+/* Make sure block preview looks exactly like frontend */
+.block-editor-block-preview__content .football-data-block {
+	/* Preview in inserter/variations */
+}
+
+/* Selected block highlight - make it subtle */
+.wp-block-football-data-match-display.is-selected {
+	outline: 2px solid #007cba;
+	outline-offset: 2px;
+}
+
+/* Error display in editor */
+.wp-block-football-data-match-display .football-data-error {
+	margin: 20px;
+}

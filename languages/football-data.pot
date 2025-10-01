@@ -1,0 +1,411 @@
+# Football Data Plugin
+# Copyright (C) 2025
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Football Data 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-15 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: football-data.php
+msgid "Football Matches"
+msgstr ""
+
+#: includes/class-plugin-core.php
+msgid "Football Data plugin requires an API key to function."
+msgstr ""
+
+msgid "Configure settings"
+msgstr ""
+
+#: includes/class-api-client.php
+msgid "API key is not configured. Please add your API key in plugin settings."
+msgstr ""
+
+msgid "API rate limit exceeded (10 requests per minute). Please try again later."
+msgstr ""
+
+msgid "Failed to decode API response."
+msgstr ""
+
+msgid "Bad request. Please check your parameters."
+msgstr ""
+
+msgid "Invalid API key. Please check your API key in plugin settings."
+msgstr ""
+
+msgid "Access forbidden. This resource may not be available on your API plan."
+msgstr ""
+
+msgid "Resource not found."
+msgstr ""
+
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+msgid "API server error. Please try again later."
+msgstr ""
+
+msgid "API request failed with status code %d."
+msgstr ""
+
+#: includes/class-cache-manager.php
+msgid "Every 12 Hours"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php
+msgid "Football Data Settings"
+msgstr ""
+
+msgid "Football Data"
+msgstr ""
+
+msgid "Settings saved successfully."
+msgstr ""
+
+msgid "API Configuration"
+msgstr ""
+
+msgid "Enter your Football Data API key. You can get a free API key by registering at %s."
+msgstr ""
+
+msgid "Cache Management"
+msgstr ""
+
+msgid "Manage cached API data to improve performance."
+msgstr ""
+
+msgid "Cache Statistics"
+msgstr ""
+
+msgid "Cached entries: %d"
+msgstr ""
+
+msgid "Cache size: %s KB"
+msgstr ""
+
+msgid "Clear Cache"
+msgstr ""
+
+msgid "Clear All Cache"
+msgstr ""
+
+msgid "Clear all cached API data. New data will be fetched on next request."
+msgstr ""
+
+msgid "Advanced Settings"
+msgstr ""
+
+msgid "Advanced plugin settings."
+msgstr ""
+
+msgid "API Key"
+msgstr ""
+
+msgid "Enter your API key"
+msgstr ""
+
+msgid "Test Connection"
+msgstr ""
+
+msgid "Your Football Data API key (free tier: 10 requests/minute)."
+msgstr ""
+
+msgid "Delete Page on Uninstall"
+msgstr ""
+
+msgid "Delete the auto-created \"Football Matches\" page when uninstalling the plugin"
+msgstr ""
+
+msgid "Insufficient permissions."
+msgstr ""
+
+msgid "API key is empty."
+msgstr ""
+
+msgid "API connection successful!"
+msgstr ""
+
+msgid "Successfully cleared %d cache entries."
+msgstr ""
+
+msgid "Testing connection..."
+msgstr ""
+
+msgid "Connection successful!"
+msgstr ""
+
+msgid "Connection failed: "
+msgstr ""
+
+msgid "Clearing cache..."
+msgstr ""
+
+msgid "Cache cleared successfully!"
+msgstr ""
+
+msgid "Failed to clear cache."
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+#: includes/blocks/class-block-registration.php
+msgid "Invalid display type."
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No teams found."
+msgstr ""
+
+msgid "No standings found."
+msgstr ""
+
+msgid "No scorers found."
+msgstr ""
+
+#: includes/blocks/football-block/src/edit.js
+msgid "Premier League (England)"
+msgstr ""
+
+msgid "La Liga (Spain)"
+msgstr ""
+
+msgid "Bundesliga (Germany)"
+msgstr ""
+
+msgid "Serie A (Italy)"
+msgstr ""
+
+msgid "Ligue 1 (France)"
+msgstr ""
+
+msgid "UEFA Champions League"
+msgstr ""
+
+msgid "Eredivisie (Netherlands)"
+msgstr ""
+
+msgid "Primeira Liga (Portugal)"
+msgstr ""
+
+msgid "Championship (England)"
+msgstr ""
+
+msgid "Matches"
+msgstr ""
+
+msgid "Teams"
+msgstr ""
+
+msgid "Standings"
+msgstr ""
+
+msgid "Top Scorers"
+msgstr ""
+
+msgid "Classic"
+msgstr ""
+
+msgid "Modern"
+msgstr ""
+
+msgid "Compact"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Every Hour"
+msgstr ""
+
+msgid "Daily"
+msgstr ""
+
+msgid "Content Settings"
+msgstr ""
+
+msgid "Display Type"
+msgstr ""
+
+msgid "Choose what information to display"
+msgstr ""
+
+msgid "Competition"
+msgstr ""
+
+msgid "Select the league or competition"
+msgstr ""
+
+msgid "Date Filters"
+msgstr ""
+
+msgid "Show Upcoming Matches"
+msgstr ""
+
+msgid "Clear Filters"
+msgstr ""
+
+msgid "Style Settings"
+msgstr ""
+
+msgid "Style Preset"
+msgstr ""
+
+msgid "Custom Colors"
+msgstr ""
+
+msgid "Header Background"
+msgstr ""
+
+msgid "Header Text"
+msgstr ""
+
+msgid "Row Background"
+msgstr ""
+
+msgid "Alternate Row Background"
+msgstr ""
+
+msgid "Border Color"
+msgstr ""
+
+msgid "Text Color"
+msgstr ""
+
+msgid "Reset Colors"
+msgstr ""
+
+msgid "Auto-Refresh Interval"
+msgstr ""
+
+msgid "Automatically refresh cached data at specified intervals"
+msgstr ""
+
+msgid "Items Per Page"
+msgstr ""
+
+msgid "Maximum number of items to display"
+msgstr ""
+
+msgid "Custom CSS"
+msgstr ""
+
+msgid "Add custom CSS styles for this block"
+msgstr ""
+
+msgid "Loading football data..."
+msgstr ""
+
+msgid "Error:"
+msgstr ""
+
+#: templates/matches-table.php
+msgid "N/A"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Home Team"
+msgstr ""
+
+msgid "Score"
+msgstr ""
+
+msgid "Away Team"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Scheduled"
+msgstr ""
+
+msgid "Live"
+msgstr ""
+
+msgid "In Play"
+msgstr ""
+
+msgid "Paused"
+msgstr ""
+
+msgid "Finished"
+msgstr ""
+
+msgid "Postponed"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+#: templates/teams-table.php
+msgid "Team"
+msgstr ""
+
+msgid "Founded"
+msgstr ""
+
+msgid "Venue"
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "Visit"
+msgstr ""
+
+#: templates/standings-table.php
+msgid "Pos"
+msgstr ""
+
+msgid "P"
+msgstr ""
+
+msgid "W"
+msgstr ""
+
+msgid "D"
+msgstr ""
+
+msgid "L"
+msgstr ""
+
+msgid "GF"
+msgstr ""
+
+msgid "GA"
+msgstr ""
+
+msgid "GD"
+msgstr ""
+
+msgid "Pts"
+msgstr ""
+
+#: templates/scorers-table.php
+msgid "Rank"
+msgstr ""
+
+msgid "Player"
+msgstr ""
+
+msgid "Goals"
+msgstr ""
+
+msgid "Assists"
+msgstr ""
+
+msgid "Penalties"
+msgstr ""

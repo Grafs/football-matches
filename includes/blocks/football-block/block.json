@@ -1,0 +1,91 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "football-data/match-display",
+	"version": "1.0.0",
+	"title": "Football Data",
+	"category": "widgets",
+	"icon": "awards",
+	"description": "Display football matches, teams, standings, and league information.",
+	"keywords": ["football", "soccer", "sports", "matches", "standings"],
+	"textDomain": "football-data",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"],
+		"anchor": true,
+		"customClassName": true
+	},
+	"attributes": {
+		"blockId": {
+			"type": "string",
+			"default": ""
+		},
+		"displayType": {
+			"type": "string",
+			"default": "matches",
+			"enum": ["matches", "teams", "standings", "scorers"]
+		},
+		"competitionCode": {
+			"type": "string",
+			"default": "PL"
+		},
+		"dateFilter": {
+			"type": "object",
+			"default": {}
+		},
+		"showOnlyUpcoming": {
+			"type": "boolean",
+			"default": false
+		},
+		"stylePreset": {
+			"type": "string",
+			"default": "modern",
+			"enum": ["classic", "modern", "compact"]
+		},
+		"colorSettings": {
+			"type": "object",
+			"default": {
+				"headerBackground": null,
+				"headerText": null,
+				"rowBackground": null,
+				"rowBackgroundAlt": null,
+				"borderColor": null,
+				"textColor": null,
+				"paginationBackground": null,
+				"paginationActiveBackground": null
+			}
+		},
+		"headerTextSize": {
+			"type": "number",
+			"default": 12
+		},
+		"textSize": {
+			"type": "number",
+			"default": 14
+		},
+		"cellPadding": {
+			"type": "number",
+			"default": 12
+		},
+		"borderRadius": {
+			"type": "number",
+			"default": 0
+		},
+		"autoRefresh": {
+			"type": "string",
+			"default": "none",
+			"enum": ["none", "hourly", "12hourly", "daily"]
+		},
+		"itemsPerPage": {
+			"type": "number",
+			"default": 10
+		},
+		"customCSS": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

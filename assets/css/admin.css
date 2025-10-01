@@ -1,0 +1,118 @@
+/**
+ * Admin Styles
+ *
+ * Styles for plugin admin settings page.
+ *
+ * @package FootballData
+ */
+
+/* Settings page layout */
+.football-data-settings {
+	max-width: 1200px;
+}
+
+/* API Key field */
+#football_data_api_key {
+	width: 400px;
+	font-family: monospace;
+}
+
+/* Test connection button */
+#football-data-test-connection {
+	margin-left: 10px;
+}
+
+/* Message boxes */
+#connection-test-message,
+#cache-clear-message {
+	margin-top: 10px;
+	padding: 10px 15px;
+	border-radius: 4px;
+	display: none;
+}
+
+#connection-test-message.success,
+#cache-clear-message.success {
+	background-color: #d4edda;
+	border: 1px solid #c3e6cb;
+	color: #155724;
+	display: block;
+}
+
+#connection-test-message.error,
+#cache-clear-message.error {
+	background-color: #f8d7da;
+	border: 1px solid #f5c6cb;
+	color: #721c24;
+	display: block;
+}
+
+#connection-test-message.loading,
+#cache-clear-message.loading {
+	background-color: #d1ecf1;
+	border: 1px solid #bee5eb;
+	color: #0c5460;
+	display: block;
+}
+
+/* Cache statistics */
+.form-table th {
+	width: 200px;
+}
+
+.form-table td p {
+	margin: 5px 0;
+}
+
+/* Button states */
+.button.loading {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+.button.loading::after {
+	content: "...";
+	animation: dots 1.5s steps(3, end) infinite;
+}
+
+@keyframes dots {
+	0%, 20% {
+		content: ".";
+	}
+	40% {
+		content: "..";
+	}
+	60%, 100% {
+		content: "...";
+	}
+}
+
+/* Help text */
+.description {
+	color: #646970;
+	font-size: 13px;
+	font-style: italic;
+	margin-top: 5px;
+}
+
+/* Settings sections */
+.form-table {
+	margin-top: 20px;
+}
+
+h2 {
+	margin-top: 30px;
+	margin-bottom: 10px;
+}
+
+/* Cache clear button */
+#football-data-clear-cache {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+#football-data-clear-cache:hover {
+	color: #ffffff;
+	background-color: #b32d2e;
+	border-color: #8a2424;
+}
